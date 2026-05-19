@@ -1,0 +1,51 @@
+name: koxna_chigatoy
+description: Restaurant QR App
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔳 QR generator
+  qr_flutter: ^4.1.0
+  qr: ^3.0.1
+  firebase_core: ^2.30.0
+  cloud_firestore: ^4.15.0
+
+  # 📷 QR scanner
+  mobile_scanner: ^3.5.5
+
+  # 💾 Local storage
+  shared_preferences: ^2.2.2
+
+  # 🎨 Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # 📱 App icon generator
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  # 🔥 Assets (keyin ishlatamiz)
+  #assets:
+  #  - assets/images/
+   # - assets/icons/
+
+  # 🔥 Font (PRO UI uchun)
+ # fonts:
+   # - family: Poppins
+    #  fonts:
+     #   - asset: assets/fonts/Poppins-Regular.ttf

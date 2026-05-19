@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192434922035",
+    "project_id": "koxnachigatoy",
+    "storage_bucket": "koxnachigatoy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192434922035:android:c20d95c759115e8aef7946",
+        "android_client_info": {
+          "package_name": "com.example.koxna_chigatoy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-4VRnLjY9zftiBAK97AQPia9yaKTSZao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
